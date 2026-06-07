@@ -1,0 +1,77 @@
+{
+  "nodeid": "tests/test_mlkem_negative.py::test_truncated_ciphertext[ML-KEM-512]",
+  "input_data": {
+    "algorithm": "ML-KEM-512",
+    "original_ciphertext_length": 768,
+    "cases": [
+      {
+        "new_length": 576,
+        "truncated_ciphertext": {
+          "length": 576,
+          "sha256": "d47bc249901b188b581afc6862c6a023abeac8c0870ab6c2e4ca1abeca719363",
+          "hex": "0df10ce6a994c1c93dcc745515935c29e3a55b1457e6f1c30a740b7b4b2f875002d97f444db30906913e857250f04270405e466665695d61526b4c5369e21040a80f04383bffab15cd153527360f1e917bc38f4bc5de49e7f8c5466f6d7cb31390c8efb895816ceee1de55d39d1b8492441dbc1902713ec11b695645a33f7c4bee88c0a8d9422adc416cdfb9b819e40618f2e3a04952f76a76353ba798737538a429bf582620ab6b99e5efe974c7be2e94f02ef0a01984269ea249fbaa8012e04d8346153bd8b9cd9263e215c4cc6a92812a213915cd6ab46ed92eaf645e2ad4f662dd5cf00de2396afa436466e9aca4a082014c776f4c4e6c786b0d39f1a6e56d86efe9adc91e8a769f2072a99df17ccccd56f9b4fd1a6f61ff18578e29589e106371b53fe0e08adb454fcb5942b01e9a04b57610f60acad633381ac95b933c1396d59110bebe4c2394bb7e6097068e00223a3f9857639e8f26933e7ab6d4afb5b60ab15ca1da54ec2461fdcacdba5ccfaf985b66c911a79e66eae1fa20ee10e55cd6307c9cb5bb5d7744bf3a350714744e61aedde696907ccae679adfc7b2e88b432503d4d1026b055743982e10058829453ed0e627c9682d0000891c867024f35fd20e8ad73e091a983a0f7f02f7e98b9093a6395ef8eb46c2ac0ca7761ea55f03c6d5342f7a65d7ebb3739c0cd5b7ac68f54b8a46d4095decbc60e5982807779c26599253deed70a5f404c8808622aa3223bb2ac0464a3c03e6ac505751fe59be3658ff08da98dd3a9915da284bc25cfe48ad2a4048d08f465dbca3875df"
+        },
+        "decap_result": {
+          "ok": true,
+          "exception_type": null,
+          "shared_secret": {
+            "length": 32,
+            "sha256": "0692db35a2e7aa9f3d1b10f00c8982ddc3d7bea867b4973930f7a8658a20764a",
+            "hex": "9b77adb7f18518793ff799c5f94e91de2a08720638dfa283e3467b6b3083ae18"
+          }
+        }
+      },
+      {
+        "new_length": 384,
+        "truncated_ciphertext": {
+          "length": 384,
+          "sha256": "aa27ad4ee8592ca4d4643252123b0200c43d12f9a8878020cfcf6b591fc0dd4e",
+          "hex": "0df10ce6a994c1c93dcc745515935c29e3a55b1457e6f1c30a740b7b4b2f875002d97f444db30906913e857250f04270405e466665695d61526b4c5369e21040a80f04383bffab15cd153527360f1e917bc38f4bc5de49e7f8c5466f6d7cb31390c8efb895816ceee1de55d39d1b8492441dbc1902713ec11b695645a33f7c4bee88c0a8d9422adc416cdfb9b819e40618f2e3a04952f76a76353ba798737538a429bf582620ab6b99e5efe974c7be2e94f02ef0a01984269ea249fbaa8012e04d8346153bd8b9cd9263e215c4cc6a92812a213915cd6ab46ed92eaf645e2ad4f662dd5cf00de2396afa436466e9aca4a082014c776f4c4e6c786b0d39f1a6e56d86efe9adc91e8a769f2072a99df17ccccd56f9b4fd1a6f61ff18578e29589e106371b53fe0e08adb454fcb5942b01e9a04b57610f60acad633381ac95b933c1396d59110bebe4c2394bb7e6097068e00223a3f9857639e8f26933e7ab6d4afb5b60ab15ca1da54ec2461fdcacdba5ccfaf985b66c911a79e66eae1fa20ee10"
+        },
+        "decap_result": {
+          "ok": true,
+          "exception_type": null,
+          "shared_secret": {
+            "length": 32,
+            "sha256": "9f0053308d3ebbf1d3e28c01235df17af63a76fc4d0d3753cb4bdf452f479c84",
+            "hex": "dc921b9aca75058e4672958a4410bd1c4a79c2ef940525b7efe329e37cf5b3b2"
+          }
+        }
+      },
+      {
+        "new_length": 1,
+        "truncated_ciphertext": {
+          "length": 1,
+          "sha256": "9d1e0e2d9459d06523ad13e28a4093c2316baafe7aec5b25f30eba2e113599c4",
+          "hex": "0d"
+        },
+        "decap_result": {
+          "ok": true,
+          "exception_type": null,
+          "shared_secret": {
+            "length": 32,
+            "sha256": "bed35bb1c46fef893f6a3160a82bab76da82f46048b560ec5105b2f5479c2fa3",
+            "hex": "e6788669737ca70b05fdc0824e8df82691cf337102553c3c5cc3ce61fa1041d7"
+          }
+        }
+      },
+      {
+        "new_length": 0,
+        "truncated_ciphertext": {
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "hex": ""
+        },
+        "decap_result": {
+          "ok": true,
+          "exception_type": null,
+          "shared_secret": {
+            "length": 32,
+            "sha256": "0643731a9a3119c2b90f5a90e7406a02dd7993aad467ce990ad43df5c1009c2e",
+            "hex": "e356abbccbf95681c1b64a7309d0281e91d1477b96e92f5eee16baf9c88f9530"
+          }
+        }
+      }
+    ]
+  }
+}

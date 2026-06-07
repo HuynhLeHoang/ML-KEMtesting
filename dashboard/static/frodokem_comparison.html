@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ML-KEM-512 vs FrodoKEM</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Comparison View</p>
+          <h1>ML-KEM-512 vs FrodoKEM</h1>
+          <p class="subtitle">
+            Dedicated benchmark page comparing ML-KEM-512 against FrodoKEM under a practical latency
+            threshold. The verdict is based on combined mean encapsulation plus decapsulation time.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a class="button-link" href="index.html">Back To Dashboard</a>
+          <button id="reload-frodo-comparison">Reload Results</button>
+          <button id="run-frodo-comparison" class="accent">Run Comparison</button>
+        </div>
+      </header>
+
+      <section class="status-strip">
+        <div id="frodo-connection-status" class="chip subtle">Connecting to dashboard server...</div>
+        <div id="frodo-action-status" class="chip subtle">Idle</div>
+      </section>
+
+      <main class="dashboard-grid">
+        <section class="card metrics-card">
+          <h2>Threshold Snapshot</h2>
+          <div id="frodo-metrics" class="metric-grid"></div>
+        </section>
+
+        <section class="card span-2">
+          <div class="card-header">
+            <h2>Threshold Rule</h2>
+            <span id="frodo-threshold-chip" class="chip subtle">Waiting for data</span>
+          </div>
+          <div id="frodo-threshold-note" class="takeaway-box"></div>
+        </section>
+
+        <section class="card span-2">
+          <div class="card-header">
+            <h2>Verdict</h2>
+            <span id="frodo-source-chip" class="chip subtle">Source information</span>
+          </div>
+          <div id="frodo-verdict-panels" class="benchmark-panels"></div>
+        </section>
+
+        <section class="card span-2">
+          <h2>Detailed Timing Table</h2>
+          <div id="frodo-table" class="table-wrap benchmark-table-wrap"></div>
+        </section>
+
+        <section class="card span-2">
+          <h2>Execution Console</h2>
+          <pre id="frodo-console" class="console-output">No comparison run output yet.</pre>
+        </section>
+      </main>
+    </div>
+
+    <script src="frodokem_compare.js"></script>
+  </body>
+</html>

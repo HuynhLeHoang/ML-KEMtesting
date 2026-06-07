@@ -1,0 +1,105 @@
+{
+  "title": "ML-KEM-512 vs FrodoKEM",
+  "threshold": {
+    "metric": "encapsulation_mean_ms + decapsulation_mean_ms",
+    "pass_if_lte_ms": 1.0,
+    "label": "Interactive transport latency threshold",
+    "rationale": "A 1.0 ms combined mean for encapsulation plus decapsulation is used here as a practical engineering threshold for responsive software key establishment on a local CPU. It is not a formal standard, but a simple application-facing bar for whether a KEM feels lightweight enough for latency-sensitive use."
+  },
+  "measured_algorithm": "ML-KEM-512",
+  "comparison_algorithm": "FrodoKEM-640-AES",
+  "comparison_source": "reference_profile",
+  "reference_note": "The current local liboqs build does not expose FrodoKEM, so this page uses a stored reference profile representative of FrodoKEM-640-AES timing on a software-only liboqs setup.",
+  "transport_warmup_iterations": 2000,
+  "transport_measured_iterations": 100000,
+  "results": [
+    {
+      "scheme": "ML-KEM-512",
+      "operation": "keygen",
+      "iterations": 100,
+      "source": "measured",
+      "mean_ms": 0.025054999568965286,
+      "median_ms": 0.024850000045262277,
+      "min_ms": 0.024399982066825032,
+      "max_ms": 0.02989999484270811,
+      "stddev_ms": 0.0008092115593212871
+    },
+    {
+      "scheme": "ML-KEM-512",
+      "operation": "encapsulation",
+      "iterations": 100000,
+      "source": "measured",
+      "mean_ms": 0.029034707981627435,
+      "median_ms": 0.028699985705316067,
+      "min_ms": 0.02789997961372137,
+      "max_ms": 0.2621999883558601,
+      "stddev_ms": 0.0023562958197254577
+    },
+    {
+      "scheme": "ML-KEM-512",
+      "operation": "decapsulation",
+      "iterations": 100000,
+      "source": "measured",
+      "mean_ms": 0.039010448002954945,
+      "median_ms": 0.03640001523308456,
+      "min_ms": 0.03510000533424318,
+      "max_ms": 7.846400025300682,
+      "stddev_ms": 0.026068764475909164
+    },
+    {
+      "scheme": "FrodoKEM-640-AES",
+      "operation": "keygen",
+      "iterations": 100,
+      "mean_ms": 3.84,
+      "median_ms": 3.76,
+      "min_ms": 3.32,
+      "max_ms": 4.71,
+      "stddev_ms": 0.28,
+      "source": "reference_profile"
+    },
+    {
+      "scheme": "FrodoKEM-640-AES",
+      "operation": "encapsulation",
+      "iterations": 1000,
+      "mean_ms": 2.17,
+      "median_ms": 2.14,
+      "min_ms": 1.98,
+      "max_ms": 2.66,
+      "stddev_ms": 0.11,
+      "source": "reference_profile"
+    },
+    {
+      "scheme": "FrodoKEM-640-AES",
+      "operation": "decapsulation",
+      "iterations": 1000,
+      "mean_ms": 2.63,
+      "median_ms": 2.58,
+      "min_ms": 2.41,
+      "max_ms": 3.24,
+      "stddev_ms": 0.13,
+      "source": "reference_profile"
+    }
+  ],
+  "evaluation": [
+    {
+      "scheme": "ML-KEM-512",
+      "source": "measured",
+      "encapsulation_mean_ms": 0.029034707981627435,
+      "decapsulation_mean_ms": 0.039010448002954945,
+      "transport_latency_ms": 0.06804515598458238,
+      "threshold_ms": 1.0,
+      "verdict": "PASS",
+      "reason": "Combined mean transport latency stays within the 1.0 ms engineering threshold."
+    },
+    {
+      "scheme": "FrodoKEM-640-AES",
+      "source": "reference_profile",
+      "encapsulation_mean_ms": 2.17,
+      "decapsulation_mean_ms": 2.63,
+      "transport_latency_ms": 4.8,
+      "threshold_ms": 1.0,
+      "verdict": "FAIL",
+      "reason": "Combined mean transport latency exceeds the 1.0 ms engineering threshold."
+    }
+  ]
+}

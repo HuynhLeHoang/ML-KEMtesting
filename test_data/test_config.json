@@ -1,0 +1,80 @@
+{
+  "algorithms": [
+    "ML-KEM-512",
+    "ML-KEM-768",
+    "ML-KEM-1024"
+  ],
+  "correctness": {
+    "multiple_round_trip_repeat": 100000
+  },
+  "cross_params": {
+    "round_trip_repeat": 100000
+  },
+  "negative": {
+    "flip_single_byte_positions": [
+      "first",
+      "middle",
+      "last"
+    ],
+    "flip_each_bit": {
+      "byte_index": 0,
+      "bit_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "truncated_ciphertext_lengths": [
+      "75%",
+      "50%",
+      "1",
+      "0"
+    ],
+    "appended_garbage_cases": [
+      {
+        "type": "hex",
+        "value": "00"
+      },
+      {
+        "type": "repeat_byte",
+        "byte": "ff",
+        "count": 16
+      },
+      {
+        "type": "random_bytes",
+        "count": 32
+      }
+    ],
+    "tampered_public_key_positions": [
+      "first",
+      "middle",
+      "last"
+    ],
+    "invalid_inputs": [
+      null,
+      "not-bytes",
+      12345
+    ]
+  },
+  "stability": {
+    "repeated_round_trip": 100000,
+    "repeated_decap": 100000,
+    "repeated_object_creation": 100000,
+    "threaded_workers": 8,
+    "threaded_round_trips_per_worker": 1000
+  },
+  "randomness": {
+    "shared_secret_samples": 200,
+    "ciphertext_samples": 100,
+    "public_key_samples": 100
+  },
+  "benchmark": {
+    "warmup_iterations": 2000,
+    "measured_iterations": 100000
+  }
+}

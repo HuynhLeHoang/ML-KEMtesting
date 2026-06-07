@@ -1,0 +1,7 @@
+{
+  "algorithm": "ML-KEM-768",
+  "round_trips": 100000,
+  "pass_count": 100000,
+  "mismatch_count": 0,
+  "exception_count": 0
+}

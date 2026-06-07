@@ -1,0 +1,59 @@
+{
+  "nodeid": "tests/test_mlkem_stability.py::test_repeated_decap_same_ciphertext[ML-KEM-512]",
+  "input_data": {
+    "algorithm": "ML-KEM-512",
+    "ciphertext": {
+      "length": 768,
+      "sha256": "937674923a52e2fafa2677cfdcefbef456a98c8e54ffadfbae5b69feaa359d43",
+      "hex": "59e387db864a5c442eb198fd95f103e6dedcf2415118a6fbb2e8c6d7b761ebf9eb90ed40ddd24d0087fbb57ee734e24f8ecde2232e41c236dfd8fc0390b74412e6eb925e17ff367aea155de19573a6c19529f51929bd84b6aa940de3f39b3fa39e8da9050c8e2ec8b6d7685c3fd2911a8ec462c6a7af82f7e607c53bd67bd19abac34c4efd499bca114a4efb98631054d04bc388a307fd06aa5b4ad42105ab3ce8815b26f3dbd3daf5eba730cb3b6a3617b62bdbf78e150aa4f1bb9f25e28c40dbf8c843c289bfa17ea8429c2ea31af98be2bd84b26eb15250af7a0a78fca6a26991f50725f5952dcaf4c72f39efacff4c92001a577e378f259ba2addd7e4f23da6068fb6b8688c727f6f807a275727a1030fd4e3991f62b5d2a00c6cd363acf526857b9f74fb518a8629597d00143b36244191c85ec59f99a2507a9da13ef6ec915b6f7d959041c4cf0f6f68463b970ca47ce7f0f76609a0f2d433784c8d48ba4ff1f81d4385637202f27be2df3e8ff9f0afd31f2f00442bd64e42adfed7b569556f8c09751e55951cb9919218bbd8b1519fedd830056d604f8df13d9f0aa18427de8b3db666e15a69a0c94e91875db8c318e3e3461e8acec8a9bcf00132681cd7260858e0b02443772acac5f7c0973620260a8f43da59809e7147899d9319e50134f82722d46e8288d9920fb0cc1c5df95e074bcfc46392c8d2b9350c327150eb29806b262b512e91ffceaea0dc76e16a964a3f41e85bdc3b23ee52909a060119b6598c7b2560a7a9cd424171688d3fb64bb60027f7cb59a089f40637846b014e95f771c07641e073b21ed4d25155c3a749555f5685f576797a69f1bc425fc9c06555aa25b1090c15a134c7c4d1a535f45ccd107e600f18962e865c256cf27e8969a7626749a5a2a6677641a942fed45268cef794edb9fd66f43e78a53f176275998fcb4afab5bd6f1ed97f37e7dbf2a53eb78f06b877321f5e01f75baa0dfc2ac995b38cfcd03f2390f96f2bd414e5180b7dc1ca001780e8ef3f90bf6af64ab3e074e5deecdb3c229db259d76101072e137ce8a2b5a83fb366d059d4f9a3f"
+    },
+    "original_shared_secret": {
+      "length": 32,
+      "sha256": "501a50d9c6c5bf78d7dcee26c2007c684998f4e1a20c4371e361f9610c06e81f",
+      "hex": "f1a8fde2564f5ab804af911691bfe9cc48953b2e11b26172624b3348d65cb102"
+    },
+    "repeat": 100000,
+    "observed_results": [
+      {
+        "ok": true,
+        "shared_secret": {
+          "length": 32,
+          "sha256": "501a50d9c6c5bf78d7dcee26c2007c684998f4e1a20c4371e361f9610c06e81f",
+          "hex": "f1a8fde2564f5ab804af911691bfe9cc48953b2e11b26172624b3348d65cb102"
+        }
+      },
+      {
+        "ok": true,
+        "shared_secret": {
+          "length": 32,
+          "sha256": "501a50d9c6c5bf78d7dcee26c2007c684998f4e1a20c4371e361f9610c06e81f",
+          "hex": "f1a8fde2564f5ab804af911691bfe9cc48953b2e11b26172624b3348d65cb102"
+        }
+      },
+      {
+        "ok": true,
+        "shared_secret": {
+          "length": 32,
+          "sha256": "501a50d9c6c5bf78d7dcee26c2007c684998f4e1a20c4371e361f9610c06e81f",
+          "hex": "f1a8fde2564f5ab804af911691bfe9cc48953b2e11b26172624b3348d65cb102"
+        }
+      },
+      {
+        "ok": true,
+        "shared_secret": {
+          "length": 32,
+          "sha256": "501a50d9c6c5bf78d7dcee26c2007c684998f4e1a20c4371e361f9610c06e81f",
+          "hex": "f1a8fde2564f5ab804af911691bfe9cc48953b2e11b26172624b3348d65cb102"
+        }
+      },
+      {
+        "ok": true,
+        "shared_secret": {
+          "length": 32,
+          "sha256": "501a50d9c6c5bf78d7dcee26c2007c684998f4e1a20c4371e361f9610c06e81f",
+          "hex": "f1a8fde2564f5ab804af911691bfe9cc48953b2e11b26172624b3348d65cb102"
+        }
+      }
+    ]
+  }
+}

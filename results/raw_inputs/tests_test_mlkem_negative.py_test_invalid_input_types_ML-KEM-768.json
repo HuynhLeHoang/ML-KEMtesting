@@ -1,0 +1,43 @@
+{
+  "nodeid": "tests/test_mlkem_negative.py::test_invalid_input_types[ML-KEM-768]",
+  "input_data": {
+    "algorithm": "ML-KEM-768",
+    "invalid_inputs": [
+      "None",
+      "'not-bytes'",
+      "12345"
+    ],
+    "outcomes": [
+      {
+        "target": "encap_secret",
+        "input_repr": "None",
+        "exception": "TypeError"
+      },
+      {
+        "target": "decap_secret",
+        "input_repr": "None",
+        "exception": "TypeError"
+      },
+      {
+        "target": "encap_secret",
+        "input_repr": "'not-bytes'",
+        "exception": "TypeError"
+      },
+      {
+        "target": "decap_secret",
+        "input_repr": "'not-bytes'",
+        "exception": "TypeError"
+      },
+      {
+        "target": "encap_secret",
+        "input_repr": "12345",
+        "exception": "TypeError"
+      },
+      {
+        "target": "decap_secret",
+        "input_repr": "12345",
+        "exception": "TypeError"
+      }
+    ]
+  }
+}

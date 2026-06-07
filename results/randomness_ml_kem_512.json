@@ -1,0 +1,6 @@
+{
+  "algorithm": "ML-KEM-512",
+  "sample_count": 200,
+  "unique_shared_secrets": 200,
+  "uniqueness_ratio": 1.0
+}

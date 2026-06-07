@@ -1,0 +1,88 @@
+{
+  "liboqs_version": "0.15.0",
+  "warmup_iterations": 2000,
+  "measured_iterations": 100000,
+  "results": [
+    {
+      "algorithm": "ML-KEM-512",
+      "operation": "keygen",
+      "mean_ms": 0.02531789400440175,
+      "median_ms": 0.02449998282827437,
+      "min_ms": 0.023399974452331662,
+      "max_ms": 0.433700013672933,
+      "stddev_ms": 0.0038285583003398477
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "operation": "encapsulation",
+      "mean_ms": 0.03196946201613173,
+      "median_ms": 0.0295999925583601,
+      "min_ms": 0.02829998265951872,
+      "max_ms": 2.6621000142768025,
+      "stddev_ms": 0.010992946277540636
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "operation": "decapsulation",
+      "mean_ms": 0.038056510017195254,
+      "median_ms": 0.03660001675598323,
+      "min_ms": 0.03539997851476073,
+      "max_ms": 0.20519999088719487,
+      "stddev_ms": 0.005796760706224402
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "operation": "keygen",
+      "mean_ms": 0.04084496499737725,
+      "median_ms": 0.03920000744983554,
+      "min_ms": 0.03749999450519681,
+      "max_ms": 0.546799972653389,
+      "stddev_ms": 0.006369040832602688
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "operation": "encapsulation",
+      "mean_ms": 0.04427936199528631,
+      "median_ms": 0.04270000499673188,
+      "min_ms": 0.04129999433644116,
+      "max_ms": 0.5393000028561801,
+      "stddev_ms": 0.006742905287476778
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "operation": "decapsulation",
+      "mean_ms": 0.05352863698906731,
+      "median_ms": 0.05219999002292752,
+      "min_ms": 0.050499977078288794,
+      "max_ms": 0.5659000016748905,
+      "stddev_ms": 0.0064128979264434175
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "operation": "keygen",
+      "mean_ms": 0.0578920720066526,
+      "median_ms": 0.05649999366141856,
+      "min_ms": 0.054199976148083806,
+      "max_ms": 0.18569998792372644,
+      "stddev_ms": 0.005968880979249444
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "operation": "encapsulation",
+      "mean_ms": 0.06173484598053619,
+      "median_ms": 0.06009999196976423,
+      "min_ms": 0.05779997445642948,
+      "max_ms": 1.4795000024605542,
+      "stddev_ms": 0.009193443216474955
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "operation": "decapsulation",
+      "mean_ms": 0.07361122301022988,
+      "median_ms": 0.07189999450929463,
+      "min_ms": 0.069500005338341,
+      "max_ms": 0.3646999830380082,
+      "stddev_ms": 0.0075288622165225645
+    }
+  ]
+}

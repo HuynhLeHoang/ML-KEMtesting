@@ -1,0 +1,77 @@
+{
+  "nodeid": "tests/test_mlkem_negative.py::test_truncated_ciphertext[ML-KEM-768]",
+  "input_data": {
+    "algorithm": "ML-KEM-768",
+    "original_ciphertext_length": 1088,
+    "cases": [
+      {
+        "new_length": 816,
+        "truncated_ciphertext": {
+          "length": 816,
+          "sha256": "565a4f294380ee045658990ba006e7f4101aafb229d53d88c54508105626c72f",
+          "hex": "81b48f9c49b8c292b6df596b974ca2a65318f47b531220942b6a080aaee3129fb1d5d335f2108993e15b5ac8eaea4d188d8706aa0e8f1fa4190211eb798f81a39fc6933a3594bbdb1ca2e586b6bc537d3fda80e4ea4a5d346854a280dd74ec9545cf1272abebcdd39f5b6f4000381276eec808420fe2573cfe01aa765434ca58f6b1f620f9f81e3f912f1cc2ddbbfc63a74f10835a9a00c19b0a71ff89cc9b375eb82509d76349a4119d149c0fabfa811defffa6304120dbcea7f574c8a0bc8bb0aef234bf4ccdbc09ca1f94e3a809807358eba8f751dfec2e0f6e380fda5dc15bef270e419ef96c3d4914b187bf4322b2dab57414085bae06553f011a7c7f1b70cec3bbdb0b200190ad97f42d483228675022da7dd0cf65aa5f1fc9db8694f14839852411c4cfd8eb160b1addf93babc4bfab567b659004b3637164dcb44a31920f4ca11037f42cba73e449c0a6ed82ee4c9c8b73f7721f27318915f5c82acd4d6d0d52860df1cf01db5b351649b66e8e236a22bc3ca60898284f5e40997ca7e972d34a6676c2b38bb4b221ee9e4e82c51c8638fa8b19935057ae53666ae833016fb695d0f7c45f6e46cdb18c126f20ab872ea0295d0ca7e554b84a8b0d5ddce4479a356c2afbe031be04ae5230e81009868bce9439efd5c108e8539cc2bc2ce31c03f68d2b633ff744414842efb1e1e62846b94710821cb8de2a0ea43db354a8a42b7c6515a5552f7359346dd1dfc78d331d31a3a0aadceb95d0c20abb4251b8f4bbb8b0b9b951ef997408f820beb5cdefc60eddc88c7e48e4615fde884c0d5856887344fae8ca674fb54b9ee04be9812ce2da101877367efd1c13f9335030241bbcbb35452c94e3c3a0a18b3f7a5875766a1415fa94658cdceff2533ba6f0a9502a180ea1e58e5cdf98bcca62c32da8558c04f31e3582736340ad3a9c856c99e0871da54a15ebc59913f4d449798fd83aada6f822885d97895d496ea7230af6597f0abebc23756927ea5b15bcf2955f0c80ad05ee08380fecab5376ab1df6bc0ba4e7fb97074ff0622991e8d1c815be69849e20ccdca39bde9c2ff168d537031ea96054ad97ab00a3c2a0ba45117d107ab36785067d01301bedfd625691f6f2d85383851dfb35637dbd60d30e9b26"
+        },
+        "decap_result": {
+          "ok": true,
+          "exception_type": null,
+          "shared_secret": {
+            "length": 32,
+            "sha256": "cfa69277b6b37c550617026f55fbf5ffeac8b2327e2dac8ef908acbd9333807c",
+            "hex": "911fe2408e3bd9d0daaa543f93a966952da725ea4df820396d307f2ac7224e7d"
+          }
+        }
+      },
+      {
+        "new_length": 544,
+        "truncated_ciphertext": {
+          "length": 544,
+          "sha256": "5ccf56acb843b29159fa25b713542310413bb01facf7ffa99891dcc010ca4624",
+          "hex": "81b48f9c49b8c292b6df596b974ca2a65318f47b531220942b6a080aaee3129fb1d5d335f2108993e15b5ac8eaea4d188d8706aa0e8f1fa4190211eb798f81a39fc6933a3594bbdb1ca2e586b6bc537d3fda80e4ea4a5d346854a280dd74ec9545cf1272abebcdd39f5b6f4000381276eec808420fe2573cfe01aa765434ca58f6b1f620f9f81e3f912f1cc2ddbbfc63a74f10835a9a00c19b0a71ff89cc9b375eb82509d76349a4119d149c0fabfa811defffa6304120dbcea7f574c8a0bc8bb0aef234bf4ccdbc09ca1f94e3a809807358eba8f751dfec2e0f6e380fda5dc15bef270e419ef96c3d4914b187bf4322b2dab57414085bae06553f011a7c7f1b70cec3bbdb0b200190ad97f42d483228675022da7dd0cf65aa5f1fc9db8694f14839852411c4cfd8eb160b1addf93babc4bfab567b659004b3637164dcb44a31920f4ca11037f42cba73e449c0a6ed82ee4c9c8b73f7721f27318915f5c82acd4d6d0d52860df1cf01db5b351649b66e8e236a22bc3ca60898284f5e40997ca7e972d34a6676c2b38bb4b221ee9e4e82c51c8638fa8b19935057ae53666ae833016fb695d0f7c45f6e46cdb18c126f20ab872ea0295d0ca7e554b84a8b0d5ddce4479a356c2afbe031be04ae5230e81009868bce9439efd5c108e8539cc2bc2ce31c03f68d2b633ff744414842efb1e1e62846b94710821cb8de2a0ea43db354a8a42b7c6515a5552f7359346dd1dfc78d331d31a3a0aadceb95d0c20abb4251"
+        },
+        "decap_result": {
+          "ok": true,
+          "exception_type": null,
+          "shared_secret": {
+            "length": 32,
+            "sha256": "1f3ce4a3cf07c54e8c3c1194e9162f47c483b11be7fef85f9f45cb38a83e348d",
+            "hex": "90b75a74bd41b421185bbbe659fe148f52d790f4b62baec9b8a9a1a04535b66c"
+          }
+        }
+      },
+      {
+        "new_length": 1,
+        "truncated_ciphertext": {
+          "length": 1,
+          "sha256": "591b7cc95037822dec5a4d593a2e2e8b19c07ddd2570e5699003d17f14c440a6",
+          "hex": "81"
+        },
+        "decap_result": {
+          "ok": true,
+          "exception_type": null,
+          "shared_secret": {
+            "length": 32,
+            "sha256": "858303861769cc1b05490bc35ef662fa8f54eb24bb80fa1cbf8129f6da8d5ee4",
+            "hex": "5b792cd6b72c0fa44a7be693dbf7699c367146a4fb8168e1f62a653c6a08e3dd"
+          }
+        }
+      },
+      {
+        "new_length": 0,
+        "truncated_ciphertext": {
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "hex": ""
+        },
+        "decap_result": {
+          "ok": true,
+          "exception_type": null,
+          "shared_secret": {
+            "length": 32,
+            "sha256": "627e0df92710402b64e4cb983a8ee813ccf7101e72f9e26a90c9fbad30abe94c",
+            "hex": "366f5eebe9c79dbbb9a09a7e55e439267380bf511708236806b1eaa87f288faa"
+          }
+        }
+      }
+    ]
+  }
+}

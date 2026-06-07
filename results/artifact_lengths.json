@@ -1,0 +1,22 @@
+{
+  "artifacts": [
+    {
+      "algorithm": "ML-KEM-512",
+      "public_key_length": 800,
+      "ciphertext_length": 768,
+      "shared_secret_length": 32
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "public_key_length": 1184,
+      "ciphertext_length": 1088,
+      "shared_secret_length": 32
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "public_key_length": 1568,
+      "ciphertext_length": 1568,
+      "shared_secret_length": 32
+    }
+  ]
+}

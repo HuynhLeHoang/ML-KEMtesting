@@ -1,0 +1,3 @@
+cryptography
+oqs
+pytest

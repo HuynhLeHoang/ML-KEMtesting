@@ -1,0 +1,18 @@
+{
+  "nodeid": "tests/test_mlkem_stability.py::test_threaded_round_trip_stress[ML-KEM-768]",
+  "input_data": {
+    "algorithm": "ML-KEM-768",
+    "workers": 8,
+    "round_trips_per_worker": 1000,
+    "counts": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ]
+  }
+}

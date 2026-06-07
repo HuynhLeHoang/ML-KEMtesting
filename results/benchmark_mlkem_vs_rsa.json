@@ -1,0 +1,84 @@
+{
+  "title": "ML-KEM-512 vs RSA-2048",
+  "comparison_note": "RSA-2048 uses RSA-OAEP over a 32-byte payload as a key-transport style comparison. This is a practical software benchmark, not a claim that the primitives are identical.",
+  "transport_warmup_iterations": 2000,
+  "transport_measured_iterations": 100000,
+  "keygen_warmup_iterations": 10,
+  "keygen_measured_iterations": 100,
+  "results": [
+    {
+      "scheme": "ML-KEM-512",
+      "operation": "keygen",
+      "iterations": 100,
+      "mean_ms": 0.024061999283730984,
+      "median_ms": 0.023900007363408804,
+      "min_ms": 0.023300002794712782,
+      "max_ms": 0.029099988751113415,
+      "stddev_ms": 0.0008274057089791225
+    },
+    {
+      "scheme": "ML-KEM-512",
+      "operation": "encapsulation",
+      "iterations": 100000,
+      "mean_ms": 0.02886233699740842,
+      "median_ms": 0.02850001328624785,
+      "min_ms": 0.027799978852272034,
+      "max_ms": 0.1379000023007393,
+      "stddev_ms": 0.0024075774987423293
+    },
+    {
+      "scheme": "ML-KEM-512",
+      "operation": "decapsulation",
+      "iterations": 100000,
+      "mean_ms": 0.035968513978587,
+      "median_ms": 0.035500008380040526,
+      "min_ms": 0.034999975468963385,
+      "max_ms": 0.5379999929573387,
+      "stddev_ms": 0.0031444666040818686
+    },
+    {
+      "scheme": "RSA-2048",
+      "operation": "keygen",
+      "iterations": 100,
+      "mean_ms": 36.2544870012789,
+      "median_ms": 30.7114999886835,
+      "min_ms": 7.17840000288561,
+      "max_ms": 111.86470001121052,
+      "stddev_ms": 22.328140295105054
+    },
+    {
+      "scheme": "RSA-2048",
+      "operation": "encrypt_32B_oaep",
+      "iterations": 100000,
+      "mean_ms": 0.022971200008760205,
+      "median_ms": 0.022500025806948543,
+      "min_ms": 0.0219999928958714,
+      "max_ms": 0.2872000040952116,
+      "stddev_ms": 0.0023999259872184904
+    },
+    {
+      "scheme": "RSA-2048",
+      "operation": "decrypt_32B_oaep",
+      "iterations": 100000,
+      "mean_ms": 0.49120995200617473,
+      "median_ms": 0.4797000146936625,
+      "min_ms": 0.4698999982792884,
+      "max_ms": 7.844200008548796,
+      "stddev_ms": 0.06182697658172871
+    }
+  ],
+  "artifact_sizes": [
+    {
+      "scheme": "ML-KEM-512",
+      "public_material_bytes": 800,
+      "ciphertext_bytes": 768,
+      "payload_bytes": 32
+    },
+    {
+      "scheme": "RSA-2048",
+      "public_material_bytes": 294,
+      "ciphertext_bytes": 256,
+      "payload_bytes": 32
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ML-KEM Test Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Local Dashboard</p>
+          <h1>ML-KEM Test Intelligence</h1>
+          <p class="subtitle">
+            Visual overview of correctness, tampering robustness, stability, randomness checks,
+            and performance across ML-KEM-512, ML-KEM-768, and ML-KEM-1024.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button id="refresh-dashboard">Reload Results</button>
+          <button id="run-tests">Run Tests</button>
+          <button id="run-benchmark">Run Benchmark</button>
+          <button id="refresh-all" class="accent">Run All</button>
+        </div>
+      </header>
+
+      <section class="status-strip">
+        <div id="connection-status" class="chip subtle">Connecting to dashboard server...</div>
+        <div id="action-status" class="chip subtle">Idle</div>
+      </section>
+
+      <main class="dashboard-grid">
+        <section class="card metrics-card">
+          <h2>Suite Snapshot</h2>
+          <div id="metric-grid" class="metric-grid"></div>
+        </section>
+
+        <section class="card metrics-card">
+          <div class="card-header">
+            <h2>Tools</h2>
+            <span class="chip subtle">Separate guided editor</span>
+          </div>
+          <p class="subtitle">
+            Open the dedicated input editor to change test settings through labeled form fields, or
+            jump to the separate ML-KEM-512 versus RSA-2048 performance comparison page.
+          </p>
+          <div class="config-toolbar">
+            <a class="button-link accent-link" href="config.html">Open Input Editor</a>
+            <a class="button-link" href="comparison.html">Open RSA Comparison</a>
+            <a class="button-link" href="frodokem_comparison.html">Open FrodoKEM Comparison</a>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <h2>Pytest Overview</h2>
+            <span id="pytest-status" class="chip">Waiting for data</span>
+          </div>
+          <div id="pytest-bars" class="bar-stack"></div>
+          <div id="pytest-summary" class="summary-line"></div>
+        </section>
+
+        <section class="card span-2">
+          <div class="card-header">
+            <h2>Performance Comparison</h2>
+            <span id="benchmark-meta" class="chip subtle">Mean milliseconds</span>
+          </div>
+          <div id="benchmark-panels" class="benchmark-panels"></div>
+          <div id="benchmark-table" class="table-wrap benchmark-table-wrap"></div>
+        </section>
+
+        <section class="card">
+          <h2>Artifact Sizes</h2>
+          <div id="artifact-chart" class="artifact-chart"></div>
+        </section>
+
+        <section class="card">
+          <h2>Stability</h2>
+          <div id="stability-panels" class="mini-panels"></div>
+        </section>
+
+        <section class="card">
+          <h2>Robustness</h2>
+          <div id="robustness-panels" class="mini-panels"></div>
+        </section>
+
+        <section class="card">
+          <h2>Randomness Sanity</h2>
+          <div id="randomness-panels" class="mini-panels"></div>
+        </section>
+
+        <section class="card span-2">
+          <h2>Per-Test Results</h2>
+          <div class="table-toolbar">
+            <input id="test-filter" type="search" placeholder="Filter by test id or outcome">
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Status</th>
+                  <th>Test</th>
+                  <th>Duration</th>
+                </tr>
+              </thead>
+              <tbody id="test-records"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card span-2">
+          <h2>Test Input Explorer</h2>
+          <div class="table-toolbar">
+            <input id="input-filter" type="search" placeholder="Filter input table by test, algorithm, category, or input text">
+          </div>
+          <div class="table-wrap input-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Test</th>
+                  <th>Algorithm</th>
+                  <th>Iterations / Size</th>
+                  <th>Tamper / Variant</th>
+                  <th>Input Summary</th>
+                </tr>
+              </thead>
+              <tbody id="input-case-rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card span-2">
+          <h2>Execution Console</h2>
+          <pre id="console-output" class="console-output">No run output yet.</pre>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
